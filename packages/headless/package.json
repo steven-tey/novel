@@ -12,6 +12,7 @@
   ],
   "scripts": {
     "dev": "tsup --watch",
+    "test": "tsup test/image-resizer.test.mjs --no-config --format esm --out-dir node_modules/.cache/novel-tests && node node_modules/.cache/novel-tests/image-resizer.test.js",
     "typecheck": "tsc --noEmit",
     "build": "tsup",
     "lint": "biome lint ./src",
