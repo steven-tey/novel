@@ -5,7 +5,7 @@ import Moveable from "react-moveable";
 export const ImageResizer: FC = () => {
   const { editor } = useCurrentEditor();
 
-  if (!editor?.isActive("image")) return null;
+  if (!editor?.isEditable || !editor.isActive("image")) return null;
 
   const updateMediaSize = () => {
     const imageInfo = document.querySelector(".ProseMirror-selectednode") as HTMLImageElement;
